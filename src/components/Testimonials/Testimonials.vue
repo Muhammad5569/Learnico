@@ -4,8 +4,8 @@ import Carousel from './Carousel.vue';
 </script>
 
 <template>
-    <div>
-        <div class="max-w-[1280px] mx-auto rounded-[24px] bg-[#FCD8CA] pt-[96px]">
+    <div class="relative">
+        <div class="max-w-[1280px] mx-auto rounded-[24px] overflow-hidden bg-[#FCD8CA] pt-[96px] left-1/2 -translate-x-1/2 absolute">
             <div class="max-w-[770px] mx-auto">
                 <div class="mx-auto bg-white  w-[100px] h-[30px] text-[14px] flex justify-center items-center">
                     <p>Testimonials</p>
