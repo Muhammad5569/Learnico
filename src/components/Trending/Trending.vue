@@ -38,7 +38,7 @@
                         <p>Enroll Cource</p>
                     </div>
                     <div class="absolute top-[230px] w-[315px] h-[315px] rounded-full left-[195px]">
-                        <img src="../../assets/trending/card1.jpg" alt="trend"
+                        <img src="../../assets/trending/card2.jpg" alt="trend"
                              class="w-full h-full rounded-full object-cover"
                         >
                     </div>
@@ -55,7 +55,7 @@
                         <p>Enroll Cource</p>
                     </div>
                     <div class="absolute top-[230px] w-[315px] h-[315px] rounded-full left-[195px]">
-                        <img src="../../assets/trending/card1.jpg" alt="trend"
+                        <img src="../../assets/trending/card3.jpg" alt="trend"
                              class="w-full h-full rounded-full object-cover"
                         >
                     </div>

@@ -38,7 +38,7 @@
                     </div>
                     <div class="bg-white">
                         <div class="w-[405px] h-[300px]">
-                            <img src="../../assets/blog1.jpg" alt="blog" class="w-full h-full object-cover">
+                            <img src="../../assets/blog2.jpg" alt="blog" class="w-full h-full object-cover">
                         </div>
                         <div class="mt-[24px] max-w-[356px] mx-auto">
                             <div
@@ -62,7 +62,7 @@
                     </div>
                     <div class="bg-white">
                         <div class="w-[405px] h-[300px]">
-                            <img src="../../assets/blog1.jpg" alt="blog" class="w-full h-full object-cover">
+                            <img src="../../assets/blog3.jpg" alt="blog" class="w-full h-full object-cover">
                         </div>
                         <div class="mt-[24px] max-w-[356px] mx-auto">
                             <div

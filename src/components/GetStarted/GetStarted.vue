@@ -13,7 +13,7 @@
                     elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros
                     dolor interdum nulla, ut commodo diam libero vitae erat.</p>
                 <div class="flex gap-2 mt-[40px]">
-                    <button class="bg-[#1F2937] w-[137px] h-[50px] rounded-[8px]">Get Started</button>
+                    <button class="bg-[#1F2937] w-[137px] h-[50px] rounded-[8px] text-white">Get Started</button>
                     <button class="flex justify-center items-center gap-2 rounded-[8px] hover:bg-[#1F2937]">
                         <p>Learn more</p>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
@@ -32,7 +32,7 @@
                 </h1>
                 <p class="text-[18px] font-[400] text-[#4B5563]">Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse varius enim in eros elementum tristique. Duis cursus, mi quis viverra ornare, eros dolor interdum nulla, ut commodo diam libero vitae erat.</p>
                 <div class="flex gap-2 mt-[40px]">
-                    <button class="bg-[#1F2937] w-[137px] h-[50px] rounded-[8px]">Get Started</button>
+                    <button class="bg-[#1F2937] w-[137px] h-[50px] rounded-[8px] text-white">Get Started</button>
                     <button class="flex justify-center items-center gap-2 rounded-[8px] hover:bg-[#1F2937]">
                         <p>Learn more</p>
                         <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20" fill="currentColor" class="size-5">
