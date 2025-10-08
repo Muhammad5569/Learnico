@@ -7,16 +7,18 @@ import About_us from './About_us.vue';
     <div class="bg-[#00353B]">
         <div class=" mx-auto px-4 ">
             <div class="max-w-[1280px] mx-auto pb-[100px]">
-                <div class="bg-[#00353B] flex justify-between items-center">
+                <div class="bg-[#00353B] flex md:justify-between justify-center items-center">
                     <div class="max-w-[600px]">
-                        <h1 class="mt-[115px] text-white text-[56px] font-[400] leading-[67.2px] font-[Poppins]">
+                        <h1 class="text-white text-[34px] text-center font-[400] font-[Poppins]
+                                md:pt-[115px]  md:text-[56px] md:leading-[67.2px] md:text-start ">
                             Become an No-Code expert and find a job
                         </h1>
-                        <p class="mt-[30px] text-white text-[17px] font-[400] leading-[27px]">Lorem ipsum dolor sit
+                        <p class="text-center mt-[30px] text-white text-[17px] font-[400] leading-[27px]
+                                md:text-start ">Lorem ipsum dolor sit
                             amet,
                             consectetur adipiscing elit. Vestibulum vel molestie magna curabitur
                             tincidunt nunc sit amet.</p>
-                        <div class="flex mt-[40px] text-white  items-center">
+                        <div class="flex mt-[40px] text-white justify-center md:justify-normal items-center">
                             <button class="bg-[#22A45A] px-[19px] py-[13px] rounded-[8px] text-[16px]">Explore
                                 Cources</button>
                             <button class="flex items-center gap-2 ml-4">
@@ -31,7 +33,7 @@ import About_us from './About_us.vue';
                                 </div>
                             </button>
                         </div>
-                        <div class="flex items-center gap-[18px] mt-[48px]">
+                        <div class="flex justify-center md:justify-normal items-center gap-[18px] mt-[48px]">
                             <!-- Profile images -->
                             <div class="flex -space-x-2">
                                 <img class="w-[48px] h-[48px] border-2 border-white"
@@ -43,8 +45,6 @@ import About_us from './About_us.vue';
                                 <img class="w-[48px] h-[48px] border-2 border-white"
                                     src="https://randomuser.me/api/portraits/men/71.jpg" alt="User 4">
                             </div>
-
-                            <!-- Stars + text -->
                             <div class=" items-center gap-2">
                                 <!-- Stars -->
                                 <div class="flex text-yellow-400 gap-1">
@@ -79,7 +79,7 @@ import About_us from './About_us.vue';
                             </div>
                         </div>
                     </div>
-                    <div>
+                    <div class="hidden lg:block">
                         <img src="../../assets/0c1d8ce959c8a63ddd3dfcdd28b1038823f1eba7.jpg" alt="pic"
                             class="rounded-[24px] w-[600px] h-[640px] object-cover">
                     </div>
