@@ -1,6 +1,6 @@
 <template>
-    <div class="relative ">
-        <div class="bg-[#FCD8CA] absolute top-[-122px] justify-center rounded-[24px] left-1/2 -translate-x-1/2 h-[425px] w-[1280px] z-10">
+    <div class="relative mb-[400px] md:mb-0">
+        <div class="bg-[#FCD8CA] absolute top-[-122px] justify-center rounded-[24px] left-1/2 -translate-x-1/2 md:h-[425px] md:w-[1280px] z-10">
             <div class="py-[64px] px-[256px]  justify-center items-center  mx-auto">
                 <div class="bg-white text-center mx-auto w-[77px] h-[27px]">
                     <p>About Us</p>
